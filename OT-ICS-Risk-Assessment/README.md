@@ -2,7 +2,7 @@
 
 **Author:** Jennifer Rodriguez  
 **Date:** December 2026  
-**Deliverable:** [OT-ICS-RiskAssessment-CocaCola-SWB.pdf](./OT-ICS-RiskAssessment-CocaCola-SWB.pdf) *(update filename if uploading as `.docx`)*
+**Deliverable:** [OT-ICS-RiskAssessment-CocaCola-SWBPDF.pdf](./OT-ICS-RiskAssessment-CocaCola-SWBPDF.pdf)
 
 > **Educational Disclaimer:** This risk assessment is an educational case study simulating a networked beverage bottling environment modeled on Coca-Cola Southwest Beverages. It uses publicly available background information alongside generalized/simulated network architecture details for demonstration purposes and does not represent actual internal security configurations.
 
