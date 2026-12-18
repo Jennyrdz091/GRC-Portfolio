@@ -13,7 +13,7 @@ A simulated corporate GRC vendor due-diligence project evaluating **ShiftPulse C
 
 ## Files in This Folder
 * [TPRM_Vendor_Assessment.xlsx](./TPRM_Vendor_Assessment.xlsx) — Three-tab workbook covering Vendor Tiering, the 15-Question Due-Diligence Questionnaire (with evidence tracking and weighted formulas), Executive Scorecard, Domain Risk Breakdown, Remediation Register, and Lifecycle Notes.
-* [Executive_Vendor_Summary.pdf](./Executive_Vendor_Summary.pdf) — One-page decision memo summarizing verified strengths, contract conditions, and ongoing monitoring requirements for leadership.
+* [Executive_Vendor_Summary.PDF](./Executive_Vendor_Summary.PDF) — One-page decision memo summarizing verified strengths, contract conditions, and ongoing monitoring requirements for leadership.
 
 ## Key Takeaways
 * **Highest Risk Domains:** Incident Response (`57.1%` domain risk — missing 48-hour breach notice clause) and Subprocessors (`42.9%` — missing public subprocessor list and SMS-vendor review).
